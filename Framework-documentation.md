@@ -1,5 +1,5 @@
 ### Introducing Geena
-# Getting Started
+# Getting started
 
 ## What is Geena ?
 
