@@ -49,7 +49,7 @@ What is an Addon/Plugin
 
 ## Views
 
-## handlers
+## Handlers
 
 ## Forms
 
