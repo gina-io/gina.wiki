@@ -1,1 +1,1 @@
-Welcome to the geena wiki!
+Welcome to the Gina wiki!
